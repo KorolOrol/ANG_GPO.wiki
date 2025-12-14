@@ -12,7 +12,7 @@ var dbm = new DataBaseManager(filepath);
 ```
 ---
 
-### Добавление в бд
+### Добавление в БД
 
 #### `Create(IElement element)`
 Создает в базе данных узел `Node`, описывающий элемент, а так же его связи `Relation` с другими узлами. 
@@ -27,4 +27,4 @@ dbm.Create(IElement);
 dbm.StorePlot(Plot);
 ```
 
-### Чтение данных в бд
+### Чтение данных в БД
