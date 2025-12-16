@@ -41,8 +41,6 @@ dbm.StorePlot(Plot);
 IElement element = dbm.Read("Character1", related: true);
 ```
 
----
-
 #### `ReadElementsByType(ElemType type)`
 Возвращает список всех элементов определённого типа (`ElemType`). Элементы возвращаются без связей с другими элементами.
 
@@ -52,8 +50,6 @@ IElement element = dbm.Read("Character1", related: true);
 ```csharp
 List<IElement> characters = dbm.ReadElementsByType(ElemType.Character);
 ```
-
----
 
 #### `ReadPlot()`
 Загружает весь сюжет (`Plot`) из базы данных, включая все элементы и все связи между ними. Метод восстанавливает полную структуру сюжета, включая параметры элементов и их отношения.
@@ -81,8 +77,6 @@ dbm.Update(updatedElement, previousName: "OldName");
 
 #### Приватный метод `Update(IElement element, Node elementNode)`
 Вспомогательный метод, который обновляет свойства переданного узла на основе данных элемента, а затем обновляет связи узла.
-
----
 
 ### Удаление данных из бд
 
